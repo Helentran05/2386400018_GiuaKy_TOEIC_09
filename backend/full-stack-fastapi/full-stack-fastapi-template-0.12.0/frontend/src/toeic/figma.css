@@ -1,0 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+.toeic-figma {
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color-scheme: light;
+}
+.toeic-figma button:not(:disabled), .toeic-figma select { cursor: pointer; }
+.toeic-figma :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
